@@ -1,0 +1,24 @@
+{
+  "version": "0.62.0",
+  "description": "Dual-mode Rust subset compiler, bundler, and typed binding generator for mirui MRVM/.mirx modules",
+  "homepage": "https://mirui.rs",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/W-Mai/mirui/releases/download/v0.62.0/mircc-x86_64-pc-windows-msvc.zip",
+      "hash": "3dc6096c1a1721b759fab704e03ce3780a85f7047494c861248ce98fe51c11e8",
+      "extract_dir": "mircc-x86_64-pc-windows-msvc"
+    }
+  },
+  "bin": "mircc.exe",
+  "checkver": {
+    "github": "https://github.com/W-Mai/mirui"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/W-Mai/mirui/releases/download/v$version/mircc-x86_64-pc-windows-msvc.zip"
+      }
+    }
+  }
+}
